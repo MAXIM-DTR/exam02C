@@ -1,5 +1,5 @@
 /*
-** fprime - affiche la décomposition en facteurs premiers
+** fprime - affiche la décomposition en facteurs premiers 
 ** Ex: 225225 → 3*3*5*5*7*11*13 | 1 → 1
 ** Si argc != 2 : afficher \n
 ** Allowed: printf, atoi
@@ -10,5 +10,7 @@
 
 int	main(int argc, char **argv)
 {
-	/* Votre code ici */
-}
+	int div;
+	if (nbr < 0)
+		retu
+0}

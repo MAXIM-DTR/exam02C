@@ -19,7 +19,7 @@ int	main(int argc, char **argv)
 	int	i;    /* Index principal: commence a la fin, recule vers le debut */
 	int	end;  /* Position du dernier char du mot courant */
 	int	j;    /* Index temporaire pour afficher le mot (de i+1 a end) */
-
+ 
 	if (argc == 2)
 	{
 		/* Aller a la fin de la string */
@@ -36,7 +36,7 @@ int	main(int argc, char **argv)
 			/* Reculer jusqu'au separateur (trouver le debut du mot) */
 			while (i >= 0 && argv[1][i] != ' ' && argv[1][i] != '\t')
 				i--;
-			/* i est maintenant sur le separateur (ou -1 si debut de string) */
+			/* i est maintenant sur le separateur   (ou -1 si debut de string) */
 			j = i + 1;  /* j pointe sur le premier char du mot */
 			while (j <= end)
 				write(1, &argv[1][j++], 1);  /* Afficher le mot */

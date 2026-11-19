@@ -9,5 +9,11 @@
 
 int	main(int argc, char **argv)
 {
-	/* Votre code ici */
+	int mirror;
+	int i = 0;
+	
+	if (argc == 2)
+	{
+		while (str[i])
+	}
 }
