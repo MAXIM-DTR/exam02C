@@ -9,7 +9,7 @@
 
 int	main(int argc, char **argv)
 {
-<<<<<<< HEAD
+
 	int mirror;
 	int i = 0;
 	
@@ -17,7 +17,7 @@ int	main(int argc, char **argv)
 	{
 		while (str[i])
 	}
-=======
+
 	int		i;
 	char	c;
 
@@ -39,5 +39,4 @@ int	main(int argc, char **argv)
 	}
 	write(1, "\n", 1);
 	return (0);
->>>>>>> 9fae429bcf122d5d62b44d2d0dd8bbcfc6201d8e
 }

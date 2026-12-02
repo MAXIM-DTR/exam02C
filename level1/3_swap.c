@@ -5,5 +5,8 @@
 
 void	ft_swap(int *a, int *b)
 {
-	/* Votre code ici */
+	int temp;
+	temp = *a;
+	*a = *b;
+	*b = temp;
 }
