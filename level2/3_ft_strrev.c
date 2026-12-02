@@ -7,22 +7,23 @@
 
 char	*ft_strrev(char *str)
 {
-	int		i;
-	int		j;
-	char	tmp;
+	int start;
+	int end;
+	int temp;
 
-	i = 0;
-	j = 0;
-	while (str[j])  // j → fin de chaîne
-		j++;
-	j--;            // j pointe sur le dernier char (avant '\0')
-	while (i < j)   // swap jusqu'au milieu
+	end = 0;
+	while (str[end])
+		end++;
+	end--;
+
+	start = 0;
+	while (start < end)
 	{
-		tmp = str[i];
-		str[i] = str[j];
-		str[j] = tmp;
-		i++;
-		j--;
+		temp = str[start];
+		str[start] = str[end];
+		str[end] = temp;
+		end--;
+		start++;
 	}
 	return (str);
 }

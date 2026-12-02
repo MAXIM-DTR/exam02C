@@ -8,22 +8,25 @@
 
 int	ft_atoi(const char *str)
 {
-	int	sign;
-	int	result;
+	int i;
+	int sign;
+	int result;
 
+	i = 0;
+	while (str[i] == ' ' || (str[i] >= 9 && str[i] <= 13))
+		i++;
 	sign = 1;
+	if (str[i] == '-' || str[i] == '+')
+	{
+		if (str[i] == '-')
+			sign = -1;
+		i++;
+	}
 	result = 0;
-	// 1) sauter les espaces et whitespace du début
-	while (*str == ' ' || *str == '\t' || *str == '\n'
-		|| *str == '\r' || *str == '\f' || *str == '\v')
-		str++;
-	// 2) lire le signe (si présent)
-	if (*str == '-')
-		sign = -1;
-	if (*str == '-' || *str == '+')
-		str++;
-	// 3) lire les chiffres et construire le nombre
-	while (*str >= '0' && *str <= '9')
-		result = result * 10 + *str++ - '0';  // *str++ lit ET avance
-	return (result * sign);
+	while (str[i] >= '0' && str[i] <= '9')
+	{
+		result = result * 10 + (str[i] - '0');
+		i++;
+	}
+	return (sign * result);
 }

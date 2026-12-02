@@ -8,19 +8,20 @@
 
 char	*ft_strpbrk(const char *s1, const char *s2)
 {
-	int	i;
-	int	j;
+	int i;
+	int j;
 
 	i = 0;
 	while (s1[i])
 	{
 		j = 0;
-		// cherche s1[i] dans s2
-		while (s2[j] && s2[j] != s1[i])
+		while (s2[j])
+		{
+			if (s1[i] == s2[j])
+				return ((char*)&s1[i]);
 			j++;
-		if (s2[j])                      // match → retourne pointeur sur ce char dans s1
-			return ((char *)(s1 + i));
+		}
 		i++;
 	}
-	return (NULL);                      // aucun char de s2 trouvé dans s1
+	return (0);
 }

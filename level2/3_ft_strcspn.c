@@ -8,19 +8,20 @@
 
 size_t	ft_strcspn(const char *s, const char *reject)
 {
-	size_t	i;
-	size_t	j;
+	size_t j;
+	size_t i;
 
 	i = 0;
 	while (s[i])
 	{
 		j = 0;
-		// cherche s[i] dans reject
-		while (reject[j] && reject[j] != s[i])
+		while (reject[j])
+		{
+			if (s[i] == reject[j])
+				return (i);
 			j++;
-		if (reject[j])      // boucle arrêtée sur un match → char trouvé dans reject
-			return (i);
+		}
 		i++;
 	}
-	return (i);             // aucun char de reject trouvé → retourne longueur totale
+	return (i);
 }
