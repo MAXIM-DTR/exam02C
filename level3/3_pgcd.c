@@ -9,5 +9,17 @@
 
 int	main(int argc, char **argv)
 {
-	/* Votre code ici */
+	int divisor;
+	int a;
+	int b;
+	if(argc == 3){
+		a = atoi(argv[1])
+		b = atoi(argv[2]);
+		divisor = a;
+		while (a % divisor != 0 || b % divisor != 0)
+			divisor--;
+		printf("%d", divisor);
+	}
+	printf("\n");
+	return (0);
 }

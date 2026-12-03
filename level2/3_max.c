@@ -7,18 +7,18 @@
 
 int	max(int *tab, unsigned int len)
 {
-	unsigned int	i;
-	int				m;
+	int result;
+	unsigned int i;
 
 	if (len == 0)
 		return (0);
-	m = tab[0];     // on part du premier élément comme max provisoire
+	result = tab[0];
 	i = 1;
 	while (i < len)
 	{
-		if (tab[i] > m)
-			m = tab[i]; // nouveau max trouvé
+		if(result < tab[i])
+			result = tab[i];
 		i++;
 	}
-	return (m);
+	return (result);
 }

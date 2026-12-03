@@ -8,5 +8,12 @@
 
 int	ft_list_size(t_list *begin_list)
 {
-	/* Votre code ici */
+	int size;
+	size = 0;
+	while (begin_list != 0)
+	{
+		size++;
+		begin_list = begin_list->;
+	}
+	return (size);
 }

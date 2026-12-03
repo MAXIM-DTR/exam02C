@@ -8,15 +8,14 @@
 
 void	print_bits(unsigned char octet)
 {
-	int		i;
-	char	bit;
+	char bit; // 0 et 1
+	int i;
 
-	i = 7;              // on commence par le bit le plus fort (MSB)
+	i = 7; // on commence avec les poids de gauche 
 	while (i >= 0)
 	{
-		// (octet >> i) met le bit i en position 0, & 1 garde seulement ce bit
-		bit = ((octet >> i) & 1) + '0';  // 0 → '0', 1 → '1'
-		write(1, &bit, 1);
+
 		i--;
 	}
+
 }
