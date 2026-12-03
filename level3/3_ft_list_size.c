@@ -13,7 +13,7 @@ int	ft_list_size(t_list *begin_list)
 	while (begin_list != 0)
 	{
 		size++;
-		begin_list = begin_list->;
+		begin_list = begin_list->next;
 	}
 	return (size);
 }
